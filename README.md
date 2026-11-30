@@ -5,6 +5,7 @@ An Angular page that loads customer reviews from a JSON file and shows them as c
 <p align="center">
   <img src="images/screenshot.png" alt="Reviews page with five review cards" width="640">
 </p>
+
 ## Overview
 
 The app reads review data from `db.json` with Angular's `HttpClient` and shows each review in a responsive card grid. The page has clear loading, error and empty states. The data in `db.json` is sample data with fictional names.
@@ -59,7 +60,3 @@ Angular 22 (standalone components, signals, HttpClient, Router), TypeScript, CSS
 ├── angular.json
 └── package.json
 ```
-
-## License
-
-MIT
