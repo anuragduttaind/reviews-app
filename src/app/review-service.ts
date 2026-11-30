@@ -20,7 +20,7 @@ export class ReviewService {
     private readonly http = inject(HttpClient);
 
     getReviews(): Observable<Review[]> {
-        return this.http.get<ReviewsResponse>('/db.json').pipe(
+        return this.http.get<ReviewsResponse>('db.json').pipe(
             map((response) => response.reviews),
         );
     }
