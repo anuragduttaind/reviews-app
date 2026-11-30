@@ -36,7 +36,7 @@ describe('ReviewService', () => {
       expect(result).toEqual(reviews);
     });
 
-    const request = httpTestingController.expectOne('/db.json');
+    const request = httpTestingController.expectOne('db.json');
     expect(request.request.method).toBe('GET');
     request.flush({ reviews });
   });
