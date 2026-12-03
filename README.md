@@ -2,6 +2,8 @@
 
 An Angular page that loads customer reviews from a JSON file and shows them as cards.
 
+**Live demo:** https://anuragduttaind.github.io/reviews-app/
+
 <p align="center">
   <img src="images/screenshot.png" alt="Reviews page with five review cards" width="640">
 </p>
@@ -18,6 +20,7 @@ The app reads review data from `db.json` with Angular's `HttpClient` and shows e
 - Routing sends `/` and unknown paths to `/reviews`.
 - Responsive CSS grid layout.
 - Unit tests with Vitest for the service (using `HttpTestingController`) and for the page.
+- GitHub Actions runs the tests on every push and pull request, and deploys to GitHub Pages only when they pass.
 
 ## Run locally
 
@@ -56,7 +59,7 @@ Angular 22 (standalone components, signals, HttpClient, Router), TypeScript, CSS
 │       ├── reviews-page.css
 │       └── *.spec.ts           # unit tests
 ├── images/screenshot.png
-├── .github/workflows/deploy.yml  # GitHub Pages deployment
+├── .github/workflows/deploy.yml  # tests, then GitHub Pages deployment
 ├── angular.json
 └── package.json
 ```
